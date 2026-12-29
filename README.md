@@ -1,18 +1,16 @@
-What I Learned
+# Sangeetha Pulicherla — Portfolio Website
 
-While building this portfolio website, I implemented a contact form that allows users to send messages directly through the site using EmailJS. Through this process, I learned how to:
+A responsive, modern, static portfolio website built from Sangeetha Pulicherla's resume using pure HTML5, CSS3, and Vanilla JavaScript (zero build step required).
 
-Integrate EmailJS to handle form submissions without needing a backend server.
+## Files Included
+- `index.html` — Complete portfolio structure (Hero, About, Technical Skills, Projects, Experience & Leadership, Education & Certifications, Contact).
+- `style.css` — Responsive dark-slate theme with subtle accents, glassmorphism cards, and mobile navigation.
+- `script.js` — Mobile menu toggle, scroll-reveal animations, and dynamic footer year.
 
-Use the emailjs.sendForm() method to capture form input and send it as an email.
+## How to Run Locally
+Simply open `index.html` in any web browser.
 
-Provide real-time feedback (success/failure alerts) to users after submission.
-
-Ensure proper field validation using basic HTML5 attributes like required and type="email".
-
-Securely initialize EmailJS using my public user ID, keeping sensitive information private.
-
-Directly implement content from the GitHub README file into my portfolio website for clear documentation and consistency.
-
-This experience gave me practical insights into integrating third-party services into frontend projects and how client-side JavaScript can manage contact functionalities effectively.
-
+## How to Deploy on GitHub Pages
+1. Create or open your GitHub Pages repository (e.g., `Sangeetha-Portfolio`).
+2. Upload `index.html`, `style.css`, and `script.js` to the root of the repository.
+3. Go to **Settings → Pages**, select the `main` branch and `/ (root)` folder, and click **Save**.
